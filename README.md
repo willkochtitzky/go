@@ -6,6 +6,7 @@ it counts the visit in GoatCounter, then forwards the visitor.
 | Short link | File | Goes to |
 |---|---|---|
 | https://go.iceandclimate.org/licor | `licor.html` | LI-COR Cloud dashboard |
+| https://go.iceandclimate.org/data | `data.html` | data.iceandclimate.org (UNE Marine and Environmental Monitoring live data) |
 
 ## Change where a QR code goes
 
